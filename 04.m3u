@@ -50,4 +50,7 @@ https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/108
 https://ciner.daioncdn.net/bloomberght/bloomberght_360p.m3u8
 #EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global" group-title="Haber" tvg-logo="https://s.haberglobal.com/assets/web/images/hg_logo.svg", Haber Global (720p)
 https://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8
-#EXTINF:-1 tvg-id="PatiTV.tr" tvg-name="Pati TV" group-title="Belgesel" tvg-logo="
+#EXTINF:-1 tvg-id="PatiTV.tr" tvg-name="Pati TV" group-title="Belgesel" tvg-logo="https://www.canlitv.diy/kanal/logo/100/13552.webp?v=tn5s8q", Pati TV
+https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
+#EXTINF:-1 tvt-id="TRTBelgesel.tr" tvg-name="TRT Belgesel" group-title="Belgesel" tvg-logo="https://www.canlitv.diy/kanal/logo/100/11106.webp?v=t4l7hj", TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
