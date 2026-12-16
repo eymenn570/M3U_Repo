@@ -3,3 +3,6 @@
 0.2 M3U Version
 • Errors have been corrected. 
 • The number of radios has been increased. 
+0.3 M3U Version
+• Mobese added to Türkiye, Istanbul
+• Russian channel added
