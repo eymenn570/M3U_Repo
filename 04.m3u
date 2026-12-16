@@ -12,7 +12,7 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="BeyazTV" group-title="Ulusal" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSD3TpL8Vy9UMCXLu2O0v0LzuB0_HurHfga6daY6ElvQ&s=10", Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 tvg-id="ShowTv.tr" tvg-name="Show TV" group-title="Ulusal" tvg-logo="https://www.showtv.com.tr/images/common/base/logo.svg", Show TV
-https://tv.ensonhaber.com/tv/tr/showtv/index.m3u8
+https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Ulusal" tvg-logo="https://turkey.mom-rsf.org/uploads/_processed_/e/7/csm_241-101_import_d773c9bbb4.png", Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-name="Cartoon Network" group-title="Çocuk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8JaHJZemp1kTE4BOJZWqiZHlk73qQDfQi0rqO9CmBA&s=10", Cartoon Network Türkiye
