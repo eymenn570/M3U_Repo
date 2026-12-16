@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-name="Cine 1" group-title="Sinema" tvg-logo="https://vipotv.com/wp-content/uploads/2023/04/Cine1-izle-vipotv.png", Cine 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/trt-1-izle-vipotv-turkiye-ulusal-kanal.png", TRT 1 (1080p)
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" group-title="Ulusal" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png", ATV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" group-title="Ulusal" tvg-logo="https://thumb.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/330px-Tv8_Yeni_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail", TV8 
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+#EXTINF:-1 tvg-id="NOWTV.tr" tvg-name="NOW TV" group-title="Ulusal" tvg-logo="https://tpsbayxekmes.merlincdn.net/img/logos/logo.svg", NOW TV
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="BeyazTV" group-title="Ulusal" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSD3TpL8Vy9UMCXLu2O0v0LzuB0_HurHfga6daY6ElvQ&s=10", Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+#EXTINF:-1 tvg-id="ShowTv.tr" tvg-name="Show TV" group-title="Ulusal" tvg-logo="https://www.showtv.com.tr/images/common/base/logo.svg", Show TV
+https://tv.ensonhaber.com/tv/tr/showtv/index.m3u8
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Ulusal" tvg-logo="https://turkey.mom-rsf.org/uploads/_processed_/e/7/csm_241-101_import_d773c9bbb4.png", Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-name="Cartoon Network" group-title="Çocuk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8JaHJZemp1kTE4BOJZWqiZHlk73qQDfQi0rqO9CmBA&s=10", Cartoon Network Türkiye
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk" group-title="Çocuk" tvg-logo="https://i.hizliresim.com/ucv59k4vh.png", TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="MinikaGO.tr" tvg-name="Minika GO" group-title="Çocuk" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2021/01/MinikaGO_Logo.png", Minika GO
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="MinikaÇocuk.tr" tvg-name="Minika Çocuk" group-title="Çocuk" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2021/01/MinikaCocuklogo.png", Minika Çocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikacocuk/minikacocuk.m3u8
+#EXTINF:-1 tvg-id="Trtdiyanetcocuk.tr" tvg-name="TRT Diyanet Çocuk" group-title="Çocuk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/TRT_Diyanet_%C3%87ocuk_logo.svg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original", TRT Diyanet Çocuk 
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Fintesttv.tr" tvg-name="Fintest TV" group-title="Müzik" tvg-logo="https://www.finest.tv/themes/default/assets/images/logo2017.png", Fintest TV
+#EXTVLCOPT:http-referrer=https://www.finest.tv/
+https://media.finest.tv/dash/live.mpd
+#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Müzik" group-title="Müzik" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/29/Trt_muzik.png/revision/latest?cb=20121222011915", TRT Müzik (1440p)
+https://tv-trtmuzik.medya.trt.com.tr/master_1440.m3u8
+#EXTINF:-1 tvg-id="KralFM.tr" tvg-name="Kral FM" group-title="Radyo" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2", Kral FM
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+#EXTINF:-1 tvg-id="KralPOP.tr" tvg-name="Kral POP" group-title="Radyo" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2", Kral POP
+https://dygedge2.radyotvonline.net/kralpop/playlist.m3u8
+#EXTINF:-1 tvg-id="NTVRadyo.tr" tvg-name="NTV Radyo" group-title="Radyo" tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/ntv-radyo.jpg", NTV Radyo
+https://dygedge.radyotvonline.net/ntvradyo/playlist.m3u8
+#EXTINF:-1 tvg-id="RadyoMastika.tr" tvg-name="Radyo Mastika" group-title="Radyo" tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/radyo-mastika.jpg", Radyo Mastika
+https://mastika1.80.yayin.com.tr/stream?/;stream.mp3
+#EXTINF:-1 tvg-id="RadyoKaradeniz.tr" tvg-name="Radyo Karadeniz" group-title="Radyo" tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/radyo-karadeniz-2.jpg", Radyo Karadeniz 
+https://dinle.radyokaradeniz.com/stream?
+#EXTINF:-1 tvg-id="Eminonu.tr" tvg-name="Eminönü" group-title="Mobese" tvg-logo="https://play-lh.googleusercontent.com/DsERjrZ82_5xhEBx6LuYGcLr1SkrMoNRPdoWY28lcevXXc6n15qdodaDObnPjs-SvJeripNUo-enRAUVmYOq", Eminönü
+https://kamerayayin.ibb.istanbul/turistikcam/eminonu.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="AnadoluHisarı.tr" tvg-name="Anadolu Hisarı" group-title="Mobese" tvg-logo="https://play-lh.googleusercontent.com/DsERjrZ82_5xhEBx6LuYGcLr1SkrMoNRPdoWY28lcevXXc6n15qdodaDObnPjs-SvJeripNUo-enRAUVmYOq", Anadolu Hisarı
+https://kamerayayin.ibb.istanbul/turistikcam/anadoluhisari.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="360Novosti.ru" tvg-name="360 Novosti" group-title="Dizi" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/3/33/360_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8_%282024%29.png/revision/latest?cb=20240605171718&path-prefix=ru", 360 Novosti
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1080.m3u8
+#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" group-title="Ekonomi" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kYr_pJ26fMpoQPKgJEACBiddx9WO4CV4akUE8yBzhrHMg=s900-c-k-c0x00ffffff-no-rj", Bloomberg HT (360p)
+https://ciner.daioncdn.net/bloomberght/bloomberght_360p.m3u8
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global" group-title="Haber" tvg-logo="https://s.haberglobal.com/assets/web/images/hg_logo.svg", Haber Global (720p)
+https://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8
+#EXTINF:-1 tvg-id="PatiTV.tr" tvg-name="Pati TV" group-title="Belgesel" tvg-logo="
