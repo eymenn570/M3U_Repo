@@ -74,3 +74,5 @@ https://live.artidijitalmedya.com/artidijital_tv3/tv3/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_tjktv/tjktv/playlist.m3u8
 #EXTINF:-1 tvg-id="EURONET.tr" tvg-name="EURONET" group-title="Tanıtım" tvg-logo="no.png", EURONET
 https://euromediacenter.com/euronet-tv-6288.m3u8
+#EXTINF:-1 tvg-id="Tv8bucuk.tr" tvg-name="TV85" group-title="Yarışma" tvg-logo="https://epg.pw/media/images/epg/2025/07/08/20250708022836872847_21.png", TV85
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=bf58ab52-4865-4c81-b223-26b41009801e
