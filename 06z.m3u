@@ -64,4 +64,13 @@ https://moondigitaledge.radyotvonline.net/worldhits/playlist.m3u8
 https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_TR128AAC.aac?/;stream.mp3
 #EXTINF:-1 tvg-id="RadyoMega17.tr" tvg-name="Radyo Mega 17" group-title="Radyo" tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/radyo-mega-17.jpg", Radyo Mega 17
 https://radyo1.radyo-dinle.tc/8012/stream?/;stream.mp3
-#EXTINF:-1 tvg-id="
+#EXTINF:-1 tvg-id="EuroD.tr" tvg-name="Euro D" group-title="Avrupa" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2025/09/euro-d.webp", Euro D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-name="Dream Türk" group-title="Müzik" tvg-logo="https://image.dreamturk.com.tr/i/dreamturk/100/800x450/571f37e3980ea80bc034ee2b.jpg", Dream Türk
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-id="Tv3.tr" tvg-name="TV 3" group-title="Yerel" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_284.png?v=3", TV3
+https://live.artidijitalmedya.com/artidijital_tv3/tv3/playlist.m3u8
+#EXTINF:-1 tvg-id="TjkTv.tr" tvg-name="TJK TV" group-title="At Yarışı" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_229.png?v=3", TJK TV
+https://live.artidijitalmedya.com/artidijital_tjktv/tjktv/playlist.m3u8
+#EXTINF:-1 tvg-id="EURONET.tr" tvg-name="EURONET" group-title="Tanıtım" tvg-logo="no.png", EURONET
+https://euromediacenter.com/euronet-tv-6288.m3u8
