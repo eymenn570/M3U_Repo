@@ -7,3 +7,5 @@ https://onstream.ankara.bel.tr/cam/00E8000BEC/index.m3u8
 https://onstream.ankara.bel.tr/cam/0098009356/index.m3u8
 #EXTINF:-1 tvg-name="06 EJA 018" group-title="DVR" tvg-logo="https://seyret.ankara.bel.tr/uploads/icons/1793685612460032929.png", 06 EJA 018
 https://onstream.ankara.bel.tr/cam/009800A779/index.m3u8
+#EXTINF:-1 tvg-name="06 FFL 280" group-title="DVR" tvg-logo="https://seyret.ankara.bel.tr/uploads/icons/1793685612460032929.png", 06 FFL 280
+https://onstream.ankara.bel.tr/cam/00B9001285/index.m3u8
