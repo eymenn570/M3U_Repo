@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="06 FMS 217", group-title="DVR" tvg-logo="https://seyret.ankara.bel.tr/uploads/icons/1793685612460032929.png", 06 FMS 217
+#EXTINF:-1 tvg-name="06 FMS 217" group-title="DVR" tvg-logo="https://seyret.ankara.bel.tr/uploads/icons/1793685612460032929.png", 06 FMS 217
 https://onstream.ankara.bel.tr/cam/00B8008FFC/index.m3u8
 #EXTINF:-1 tvg-name="06 FZC 626" group-title="DVR" tvg-logo="https://seyret.ankara.bel.tr/uploads/icons/1793685612460032929.png", 06 FZC 626
 https://onstream.ankara.bel.tr/cam/00E8000BEC/index.m3u8
