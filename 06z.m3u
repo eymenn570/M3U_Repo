@@ -44,6 +44,10 @@ https://dinle.radyokaradeniz.com/stream?
 https://kamerayayin.ibb.istanbul/turistikcam/eminonu.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AnadoluHisarı.tr" tvg-name="Anadolu Hisarı" group-title="Mobese" tvg-logo="https://play-lh.googleusercontent.com/DsERjrZ82_5xhEBx6LuYGcLr1SkrMoNRPdoWY28lcevXXc6n15qdodaDObnPjs-SvJeripNUo-enRAUVmYOq", Anadolu Hisarı
 https://kamerayayin.ibb.istanbul/turistikcam/anadoluhisari.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="PIERRELoti.tr" tvg-name="PIERRE LOTI" group-title="Mobese" tvg-logo="https://play-lh.googleusercontent.com/DsERjrZ82_5xhEBx6LuYGcLr1SkrMoNRPdoWY28lcevXXc6n15qdodaDObnPjs-SvJeripNUo-enRAUVmYOq", PIERRE LOTI
+https://kamerayayin.ibb.istanbul/turistikcam/pierreloti.stream/playlist.m3u8
+##XTINF:-1 tvg-id="PIERRELOTImp3.tr" tvg-name="PIERRELOTIMP3" group-title="Mobese Ses Yayınları" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mp3_format_logo.svg/1280px-Mp3_format_logo.svg.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail", PIERRE LOTI MP3
+https://istanbuluseyret.ibb.istanbul/sounds/cameras/sound/69d8ae0b118fe-3385.mp3
 #EXTINF:-1 tvg-id="360Novosti.ru" tvg-name="360 Novosti" group-title="Dizi" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/3/33/360_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8_%282024%29.png/revision/latest?cb=20240605171718&path-prefix=ru", 360 Novosti
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1080.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" group-title="Ekonomi" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kYr_pJ26fMpoQPKgJEACBiddx9WO4CV4akUE8yBzhrHMg=s900-c-k-c0x00ffffff-no-rj", Bloomberg HT (360p)
